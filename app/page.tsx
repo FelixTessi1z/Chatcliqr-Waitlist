@@ -154,13 +154,13 @@ const handleTestimonialSubmit = async (e: React.FormEvent) => {
     { perk: "Early access to new features", icon: "🚀" },
     { perk: "Custom integration assistance", icon: "🔗" },
     { perk: "Exclusive community badge", icon: "🏆" },
-    { perk: "1-on-1 setup call with founder", icon: "👋" },
+  
   ]
 
   const faqItems = [
     {
       question: "When will Chatcliqr be available?",
-      answer: "We're launching in Q1 2025. Early access members will get first dibs with special pricing.",
+      answer: "We're launching in Q1 2026 or sooner. Early access members will get first dibs with special pricing.",
     },
     {
       question: "How much will it cost?",
@@ -190,7 +190,7 @@ const handleTestimonialSubmit = async (e: React.FormEvent) => {
     {
       question: "What if I need help?",
       answer:
-        "We offer email support for all plans, priority support for Standard and Pro plans, and 1-on-1 setup calls for early access members.",
+        "We offer email support for all plans, priority support for Standard and Pro plans.",
     },
     {
       question: "Can I cancel anytime?",
@@ -601,7 +601,7 @@ const handleTestimonialSubmit = async (e: React.FormEvent) => {
                   Get early access and shape the future of Chatcliqr
                 </h2>
                 <p className="text-muted-foreground text-lg mb-8">
-                  Join 2,500+ founders and business owners getting ready to automate their customer conversations.
+                  Join founders and business owners getting ready to automate their customer conversations.
                 </p>
               </div>
 

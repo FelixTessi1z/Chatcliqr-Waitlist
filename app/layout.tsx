@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   description:
     "Build, train, and deploy custom AI assistants that engage visitors, capture leads, and automate replies — no coding needed. Start your 7-day free trial today.",
   keywords:
-    "AI chatbot builder, business automation, GPT-4o chatbot, no-code AI assistant, lead capture, customer support automation",
+    "AI chatbot builder, business automation, GPT-5 chatbot, no-code AI assistant, lead capture, customer support automation",
     generator: 'v0.app'
 }
 
